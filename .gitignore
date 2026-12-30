@@ -1,0 +1,17 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDE files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Local client data
+Clint.txt
+Clients.txt
